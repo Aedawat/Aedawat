@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Aedawat 👋
 
-<!--
-**Aedawat/Aedawat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Digital Science and Technology Student
 
-Here are some ideas to get you started:
+I'm studying Digital Science and Technology at Kasetsart University, Sriracha Campus. I'm interested in software development and AI, and I enjoy building my skills through hands-on practice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## เกี่ยวกับฉัน
+
+- 🎓 กำลังศึกษาสาขา Digital Science and Technology ที่มหาวิทยาลัยเกษตรศาสตร์ วิทยาเขตศรีราชา
+- 🤖 มีประสบการณ์ฝึกเทรน AI โดยใช้ Anaconda
+- 💻 สนใจและฝึกพัฒนาทั้ง Frontend และ Backend
+- 🌱 มุ่งมั่นเรียนรู้เทคโนโลยีและพัฒนาทักษะผ่านการลงมือทำ
+
+## About Me
+
+- 🎓 Studying Digital Science and Technology at Kasetsart University, Sriracha Campus
+- 🤖 Hands-on experience training AI using Anaconda
+- 💻 Exploring both frontend and backend development
+- 🌱 Continuously learning and developing practical skills
+
+## ติดต่อ
+
+- GitHub: [@Aedawat](https://github.com/Aedawat)
+
+---
+
+*Thanks for visiting my profile!*
