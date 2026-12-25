@@ -21,6 +21,8 @@ I'm studying Digital Science and Technology at Kasetsart University, Sriracha Ca
 ## ติดต่อ
 
 - GitHub: [@Aedawat](https://github.com/Aedawat)
+- Phone: 0631901990
+- Email: aedawat.j@ku.th
 
 ---
 
